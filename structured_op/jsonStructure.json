@@ -1,0 +1,13 @@
+{
+    "title":"student" , 
+    "description":"schema about student" ,
+    "type":  "object", 
+    "properties": {
+        "name": {"type": "string"},
+        "age": {"type": "integer"},
+        "email": {"type": "string"},
+        "grade": {"type": "number", "minimum": 1.0, "maximum": 5.0}
+    },
+    "required": ["name", "age", "email"]
+}
+
